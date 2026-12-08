@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECO-LOGIC Mini</title>
+    <style>
+      body { margin: 0; background: #14161c; color: #d8dee9; font: 14px/1.4 ui-monospace, Consolas, monospace; }
+      main { display: flex; gap: 16px; padding: 16px; align-items: flex-start; flex-wrap: wrap; }
+      #game canvas { image-rendering: pixelated; border: 2px solid #2e3440; }
+      #panel { width: 420px; }
+      .controls { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+      button { font: inherit; background: #2e3440; color: #eceff4; border: 1px solid #4c566a; padding: 4px 10px; cursor: pointer; }
+      button:disabled { opacity: 0.4; cursor: default; }
+      pre { white-space: pre-wrap; background: #1b1e26; padding: 8px; margin: 0 0 10px; border: 1px solid #2e3440; }
+      #error { color: #bf616a; min-height: 1.4em; }
+      h1 { font-size: 16px; margin: 0 0 8px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div id="game"></div>
+      <div id="panel">
+        <h1>ECO-LOGIC Mini</h1>
+        <div class="controls">
+          <button id="lvl1">Level 1</button>
+          <button id="lvl2">Level 2</button>
+          <button id="reset">Reset</button>
+          <button id="jevStep">JEV Step</button>
+          <button id="jevAuto">JEV Auto</button>
+          <button id="jevStop">Stop</button>
+        </div>
+        <div id="error"></div>
+        <pre id="status"></pre>
+        <pre id="decision"></pre>
+        <pre id="usage"></pre>
+        <div>Keys: ←/A →/D move · E interact · Space wait · R reset</div>
+      </div>
+    </main>
+    <script type="module" src="/src/client/main.ts"></script>
+  </body>
+</html>
